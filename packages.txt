@@ -1,0 +1,7 @@
+htop
+curl
+wget
+gnupg
+apt-transport-https
+ca-certificates
+software-properties-common
