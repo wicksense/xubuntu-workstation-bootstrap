@@ -1,6 +1,6 @@
 # xubuntu-workstation-bootstrap
 
-Idempotent bootstrap script for fresh **Xubuntu** installs.
+Bootstrap script for fresh **Xubuntu** installs.
 
 This sets up a baseline workstation with:
 - OpenSSH server
