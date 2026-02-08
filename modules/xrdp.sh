@@ -6,7 +6,7 @@ install_xrdp() {
   local workdir="${XRDP_WORKDIR:-$HOME/Downloads}"
   local zip_path="$workdir/xrdp-installer-${version}.zip"
   local sh_path="$workdir/xrdp-installer-${version}.sh"
-  local flags="${XRDP_FLAGS:--s -l}"
+  local flags="${XRDP_FLAGS:--c -s}"
 
   echo "XRDP installer source: $zip_url"
   echo "Flags: $flags"

@@ -48,6 +48,6 @@ MIT
 ## XRDP module defaults
 
 - `XRDP_INSTALLER_VERSION=1.5.6`
-- `XRDP_FLAGS="-s -l"`
+- `XRDP_FLAGS="-c -s"`
 
 Adjust these in `config.env` if needed.
