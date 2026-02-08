@@ -4,7 +4,7 @@ Idempotent bootstrap script for fresh **Xubuntu** installs.
 
 This sets up a baseline workstation with:
 - OpenSSH server
-- XRDP (via latest c-nergy script flow)
+- XRDP (via c-nergy installer script flow)
 - Sublime Text
 - VS Code
 - htop
@@ -28,7 +28,7 @@ chmod +x bootstrap.sh
 ## Notes
 
 - Script is designed to be **safe to re-run**.
-- XRDP module asks for confirmation before running external installer logic.
+- XRDP module uses c-nergy installer flow (download zip -> unzip -> chmod -> run as normal user).
 - Logs are written to `~/bootstrap-logs/`.
 
 ## Included packages
@@ -43,3 +43,11 @@ See `packages.txt`.
 ## License
 
 MIT
+
+
+## XRDP module defaults
+
+- `XRDP_INSTALLER_VERSION=1.5.6`
+- `XRDP_FLAGS="-s -l"`
+
+Adjust these in `config.env` if needed.
