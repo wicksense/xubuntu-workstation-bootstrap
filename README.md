@@ -51,3 +51,11 @@ MIT
 - `XRDP_FLAGS="-c -s"`
 
 Adjust these in `config.env` if needed.
+
+
+## Snap behavior
+
+Set `SNAP_POLICY` in `config.env`:
+- `auto` (default): install `snapd` automatically if missing
+- `prompt`: ask before installing `snapd`
+- `skip`: do not install `snapd`; skip snap-based apps
